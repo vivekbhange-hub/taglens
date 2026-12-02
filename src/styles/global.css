@@ -155,3 +155,16 @@ code { font-family: var(--type); font-size: 0.92em; background: var(--paper-3); 
 .more-tools a { display: grid; gap: 2px; text-decoration: none; }
 .more-tools a b { font-weight: 600; text-decoration: underline; text-underline-offset: .18em; text-decoration-color: color-mix(in oklab, currentColor 40%, transparent); }
 .more-tools a span { font-size: .85em; opacity: .75; }
+/* Compact hero (2026-12): smaller heading and one short line, so the drop tag is in the first screen.
+   The header is solid (no backdrop-filter): a blurred sticky header can leave a stray copy of its
+   bottom border across the page when scrolling at fractional zoom in Chrome. */
+.site-head { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.stage { padding: 24px 0 24px !important; }
+.stage-grid { gap: 28px !important; }
+.stage .stage-copy h1 { font-size: clamp(1.9rem, 1.35rem + 2vw, 2.9rem); line-height: 1.05; max-width: 16ch; }
+.stage-copy .lede { font-size: 1.0625rem !important; margin-top: 10px; }
+.droptag-body { min-height: 230px !important; padding-top: 28px !important; padding-bottom: 22px !important; }
+.tool-intro { padding-top: 28px; }
+.tool-intro p { max-width: 70ch; color: var(--ink-2); }
+@media (max-width: 880px) { .stage { padding-top: 16px !important; } .stage-grid { gap: 14px !important; } .droptag-body { min-height: 200px !important; } }
+

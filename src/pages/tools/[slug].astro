@@ -32,14 +32,16 @@ const jsonLd = [
   <Checker preset={tool.preset}>
     <p class="crumb"><a href="/tools/">Tools</a> <span aria-hidden="true">/</span> {group?.name}</p>
     <h1>{tool.h1}</h1>
-    <p class="lede">{tool.intro}</p>
+    <p class="lede">{tool.short}</p>
   </Checker>
+
+  <section class="wrap tool-intro"><p>{tool.intro}</p></section>
 
   <Faq items={tool.faq} />
   <Directory exclude={tool.slug} heading="Other tools" />
 </Base>
 
 <style>
-  .crumb { color: var(--muted); font-size: 0.93rem; margin-bottom: 14px; }
+  .crumb { color: var(--muted); font-size: 0.85rem; margin-bottom: 8px; }
   .crumb a { color: var(--ink-2); }
 </style>
